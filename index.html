@@ -47,9 +47,9 @@
     </div>
 
     <div class="stage" id="stage">
-      <div class="phone p-left" data-par="-0.10" data-img="assets/5-history.jpg"></div>
-      <div class="phone p-center" data-par="0" data-img="assets/1-home.jpg"></div>
-      <div class="phone p-right" data-par="-0.10" data-img="assets/2-preview.jpg"></div>
+      <div class="phone p-left" data-par="-0.10" data-img="assets/5-history.jpg?v=2"></div>
+      <div class="phone p-center" data-par="0" data-img="assets/1-home.jpg?v=2"></div>
+      <div class="phone p-right" data-par="-0.10" data-img="assets/2-preview.jpg?v=2"></div>
       <div class="chip" data-par="-0.22" style="left:calc(50% - 470px);top:470px">
         <img class="thumb" src="assets/demo/scene2.png" alt="">
         <span><b>Saved to Photos</b><small>3 photos · 1440 × 1800</small></span>
@@ -64,7 +64,7 @@
   <!-- Film -->
   <section class="film-sec" id="film">
     <div class="film" id="film-frame">
-      <video id="filmVideo" src="assets/hoardie-film.mp4?v=2" poster="assets/hoardie-film.jpg" muted loop playsinline preload="metadata"></video>
+      <video id="filmVideo" src="assets/hoardie-film.mp4?v=3" poster="assets/hoardie-film.jpg?v=2" muted loop playsinline preload="metadata"></video>
       <button class="sound" id="soundBtn" aria-label="Turn sound on">
         <svg id="sndOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
         <svg id="sndOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
@@ -116,7 +116,7 @@
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
           <h3>Full resolution.<br>Every frame.</h3>
           <p>Hoardie saves the original when Photos supports it. Otherwise it converts the video at the same resolution and frame rate. Choose Files to keep the original.</p>
-          <div class="shot"><img src="assets/2-preview.jpg" alt="A post preview in Hoardie showing three photos at 1440 by 1800" loading="lazy"></div>
+          <div class="shot"><img src="assets/2-preview.jpg?v=2" alt="A post preview in Hoardie showing three photos at 1440 by 1800" loading="lazy"></div>
         </article>
         <article class="tile t-2 dark rv" style="--d:.08s">
           <span class="ico" style="background:rgba(255,255,255,.12)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="4" width="12" height="17" rx="3"/><path d="M9 4.5v-.7A1.8 1.8 0 0 1 10.8 2h2.4A1.8 1.8 0 0 1 15 3.8v.7"/></svg></span>
@@ -140,14 +140,14 @@
           <span class="ico light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg></span>
           <h3>Photos or Files.</h3>
           <p>Straight into your camera roll, or tucked away in Files. Your call.</p>
-          <div class="shot" style="width:150px;right:-30px;top:200px;transform:rotate(-8deg)"><img src="assets/6-settings.jpg" alt="Hoardie settings with Photos and Files" loading="lazy"></div>
+          <div class="shot" style="width:150px;right:-30px;top:200px;transform:rotate(-8deg)"><img src="assets/6-settings.jpg?v=2" alt="Hoardie settings with Photos and Files" loading="lazy"></div>
         </article>
         <article class="tile t-4 rv" style="--d:.08s">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></span>
           <h3>A history worth keeping.</h3>
           <p>Everything you've saved, with who posted it and where. Filter, reopen the original post, or let it go with an undo.</p>
           <div class="seg" id="seg"><span class="on">All<small>6</small></span><span>Photos<small>3</small></span><span>Videos<small>3</small></span></div>
-          <div class="shot" style="top:60px"><img src="assets/5-history.jpg" alt="Hoardie history grid" loading="lazy"></div>
+          <div class="shot" style="top:60px"><img src="assets/5-history.jpg?v=2" alt="Hoardie history grid" loading="lazy"></div>
         </article>
       </div>
     </div>
@@ -180,12 +180,12 @@
   <section class="sec" id="gallery" style="padding-top:60px;padding-bottom:80px">
     <div class="wrap"><div class="sec-head" style="margin-bottom:30px"><p class="eyebrow rv">A closer look</p><h2 class="display rv" style="--d:.08s">Clean, quiet, yours.</h2></div></div>
     <div class="rail" id="rail">
-      <figure class="rv"><div class="phone" data-img="assets/1-home.jpg"></div><figcaption>Paste a link, or just tap Hoardie</figcaption></figure>
-      <figure class="rv" style="--d:.06s"><div class="phone" data-img="assets/2-preview.jpg"></div><figcaption>See every photo first</figcaption></figure>
-      <figure class="rv" style="--d:.12s"><div class="phone" data-img="assets/4-video.jpg"></div><figcaption>4K video, original sound</figcaption></figure>
-      <figure class="rv" style="--d:.18s"><div class="phone" data-img="assets/3-saved.jpg"></div><figcaption>Saved, with a little tap</figcaption></figure>
-      <figure class="rv" style="--d:.24s"><div class="phone" data-img="assets/5-history.jpg"></div><figcaption>Everything you've kept</figcaption></figure>
-      <figure class="rv" style="--d:.30s"><div class="phone" data-img="assets/6-settings.jpg"></div><figcaption>Simple settings</figcaption></figure>
+      <figure class="rv"><div class="phone" data-img="assets/1-home.jpg?v=2"></div><figcaption>Paste a link, or just tap Hoardie</figcaption></figure>
+      <figure class="rv" style="--d:.06s"><div class="phone" data-img="assets/2-preview.jpg?v=2"></div><figcaption>See every photo first</figcaption></figure>
+      <figure class="rv" style="--d:.12s"><div class="phone" data-img="assets/4-video.jpg?v=2"></div><figcaption>4K video, original sound</figcaption></figure>
+      <figure class="rv" style="--d:.18s"><div class="phone" data-img="assets/3-saved.jpg?v=2"></div><figcaption>Saved, with a little tap</figcaption></figure>
+      <figure class="rv" style="--d:.24s"><div class="phone" data-img="assets/5-history.jpg?v=2"></div><figcaption>Everything you've kept</figcaption></figure>
+      <figure class="rv" style="--d:.30s"><div class="phone" data-img="assets/6-settings.jpg?v=2"></div><figcaption>Simple settings</figcaption></figure>
     </div>
   </section>
 
